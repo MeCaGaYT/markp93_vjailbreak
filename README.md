@@ -13,6 +13,10 @@ This is the k8s controller that schedules migrations.
 ## v2v-cli
 A CLI tool that starts the migration. It is not needed in the current version of vJailbreak.
 
+## new linls
+1. https://github.com/platform9/vjailbreak
+2. https://github.com/man-group/vjailbreak
+
 ## Video Demo
 
 https://github.com/user-attachments/assets/1f829fba-60dc-422e-b28d-ff79347a1d87
